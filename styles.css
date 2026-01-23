@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    line-height: 1.4;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    text-align: center;
+    color: #000;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    font-weight: normal;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 10px 14px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    color: #000;
+    font-weight: normal;
+}
+
+button.calc-btn {
+    background-color: #e0e0e0;
+}
+
+button.reset-btn {
+    background-color: #d0d0d0;
+    flex: 1 1 100%;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.result-area {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+    min-height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ddd;
+}
+
+.result-area p {
+    margin: 3px 0;
+    color: #000;
+    font-size: 14px;
+}
+
+.result-label {
+    color: #666;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.result-value {
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 3px;
+}
+
